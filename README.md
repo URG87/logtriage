@@ -1,4 +1,4 @@
-# LogTriage — AI-Powered Security Log Analyzerfg
+# LogTriage — AI-Powered Security Log Analyzer
 
 An AI-powered **security log triage** command-line tool. It reads a security log
 file and uses a coding language model (Qwen Coder, or any OpenAI-compatible
