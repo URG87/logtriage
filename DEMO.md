@@ -41,7 +41,7 @@ My saved results from testing LogTriage:
 - Semgrep scan: 0 findings
 
 ## Demo Screenshots
-
+![Project demonstration](Screen%20Shot%202026-11-28%20at%2010.41.46%20AM.png)
 
 ## Conclusion
 
