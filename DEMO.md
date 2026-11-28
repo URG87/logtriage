@@ -42,7 +42,9 @@ My saved results from testing LogTriage:
 
 ## Demo Screenshots
 ![Project demonstration](Screen%20Shot%202026-11-28%20at%2010.41.46%20AM.png)
+### Semgrep Security Scan
 
+![Semgrep results](semgrep-results.png)
 ## Conclusion
 
 My tool analyzes security logs and identifies normal, suspicious, and malicious activity. In the future, I would like to improve its accuracy and test it with more security log files.
