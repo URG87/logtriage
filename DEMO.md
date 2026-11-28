@@ -58,6 +58,10 @@ My saved results from testing LogTriage:
 
 ![CSV and Sigma results](csv-and-sigma-results.png)
 
+### JSON Output Results
+
+![JSON classification results](json-results.png)
+
 ## Conclusion
 
 My tool analyzes security logs and identifies normal, suspicious, and malicious activity. In the future, I would like to improve its accuracy and test it with more security log files.
