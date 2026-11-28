@@ -62,6 +62,12 @@ My saved results from testing LogTriage:
 
 ![JSON classification results](json-results.png)
 
+### Successful End-to-End Run
+
+![Full run results](full-run-results.png)
+
+The tool successfully analyzed 20 log entries and generated CSV, JSON, and Sigma rule output files.
+
 ## Conclusion
 
 My tool analyzes security logs and identifies normal, suspicious, and malicious activity. In the future, I would like to improve its accuracy and test it with more security log files.
