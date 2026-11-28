@@ -31,16 +31,18 @@ Show these steps on screen (a screen recording, or a few clear screenshots):
 
 ## Example run
 
-```
-$ python logtriage.py --input ssh_auth_log.txt --rule sigma --rule-out rule.txt
-Connected. Model: Qwen/Qwen2.5-Coder-7B-Instruct
-Assessing 200 entries from ssh_auth_log.txt ...
-  BENIGN     121
-  SUSPICIOUS  58
-  MALICIOUS   21
-Wrote triage_results.csv
-Wrote rule.txt
-```
+My saved results from testing LogTriage:
 
-Put your recording link (or screenshots) here, plus one or two sentences about
-what the tool does and what you would improve next.
+- Total log entries: 20
+- BENIGN: 14
+- SUSPICIOUS: 6
+- MALICIOUS: 0
+- Unit tests: 5 passed
+- Semgrep scan: 0 findings
+
+## Demo Screenshots
+
+
+## Conclusion
+
+My tool analyzes security logs and identifies normal, suspicious, and malicious activity. In the future, I would like to improve its accuracy and test it with more security log files.
