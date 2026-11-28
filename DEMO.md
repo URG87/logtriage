@@ -66,7 +66,7 @@ My saved results from testing LogTriage:
 
 ![Full run results](full-run-results.png)
 
-The tool successfully analyzed 20 log entries and generated CSV, JSON, and Sigma rule output files.
+The tool successfully analyzed 20 log entries and generated CSV, JSON, and Sigma rule output file's.
 
 ## Conclusion
 
