@@ -54,6 +54,10 @@ My saved results from testing LogTriage:
 
 ![CLI help and passing tests](cli-help.png)
 
+### CSV Results and Generated Sigma Rule
+
+![CSV and Sigma results](csv-and-sigma-results.png)
+
 ## Conclusion
 
 My tool analyzes security logs and identifies normal, suspicious, and malicious activity. In the future, I would like to improve its accuracy and test it with more security log files.
